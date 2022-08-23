@@ -43,7 +43,7 @@ Online B2C can be broken down into five categories: direct sellers, online inter
 5. Fee-based. Direct-to-consumer sites like Netflix charge a fee so consumers can access their content. The site may also offer free but limited content while charging for most of it. The New York Times and other large newspapers often use a fee-based B2C business model.
 
 ### B2C vs. Business-to-Business (B2B)
-As mentioned above, the business-to-consumer model differs from the business-to-business (B2B) model. While consumers buy products for their personal use, businesses buy products to use for their companies. Large purchases, such as [capital equipment](https://www.investopedia.com/terms/c/capitalgoods.asp), generally require approval from those who head up a company. This makes a business' purchasing power more complex than that of the average consumer.
+As mentioned above, the business-to-consumer model differs from the business-to-business (B2B) model. While consumers buy products for their personal use, businesses buy products to use for their companies. Large purchases, such as capital equipment, generally require approval from those who head up a company. This makes a business' purchasing power more complex than that of the average consumer.
 
 Unlike the B2C business model, pricing structures tend to be different in the B2B model. With B2C, consumers often pay the same price for the same products. However, prices are not necessarily the same. Businesses tend to negotiate prices and payment terms.
 
