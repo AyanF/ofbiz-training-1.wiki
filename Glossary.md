@@ -3,4 +3,19 @@
 #### Artifact 
  An artifact is one of many kinds of tangible by-products produced during the development of software.
 
+#### ICP
+Ideal Customer Profile
+
+#### Graceful Degradation
+Graceful degradation is the ability of a computer, machine, electronic system or network to maintain limited functionality even when a large portion of it has been destroyed or rendered inoperative. The purpose of graceful degradation is to prevent catastrophic failure.
+
+#### Catastrophic Failure
+Catastrophic failure is a complete, sudden, often unexpected breakdown in a machine, electronic system, computer or network.
+
+#### IMS
+Inventory Management System
+
+#### WMS
+Warehouse Management System
+
 #### 
