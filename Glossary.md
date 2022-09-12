@@ -15,6 +15,9 @@ Catastrophic failure is a complete, sudden, often unexpected breakdown in a mach
 #### IMS
 Inventory Management System
 
+#### IM
+Inventory Management - keeps track of inventory for accounting and financial purpose.
+
 #### WMS
 Warehouse Management System
 
