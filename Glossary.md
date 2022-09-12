@@ -18,4 +18,7 @@ Inventory Management System
 #### WMS
 Warehouse Management System
 
+#### BI
+Business intelligence
+
 #### 
