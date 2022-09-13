@@ -24,4 +24,8 @@ Warehouse Management System
 #### BI
 Business intelligence
 
-#### 
+#### ATP
+Available to promise
+
+#### QOH
+Quantity on hand 
