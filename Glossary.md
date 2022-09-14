@@ -32,3 +32,6 @@ Quantity on hand
 
 #### IOPS 
 Input Output Operations per second
+
+#### Linear Growth
+A quantity grows linearly if it grows by a constant amount for each unit of time.
