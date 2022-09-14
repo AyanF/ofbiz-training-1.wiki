@@ -29,3 +29,6 @@ Available to promise
 
 #### QOH
 Quantity on hand 
+
+#### IOPS 
+Input Output Operations per second
