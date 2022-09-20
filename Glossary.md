@@ -35,3 +35,12 @@ Input Output Operations per second
 
 #### Linear Growth
 A quantity grows linearly if it grows by a constant amount for each unit of time.
+
+#### Inbound Shipment
+When a vendor packs the purchase order items to ship to the buyer's receiving destinations
+
+#### Line Item
+Line items are anything on an order affecting the order total (e.g. products, taxes, shipping, discounts, fees, etc.)
+
+#### Mutex
+a program object that is created so that multiple program thread can take turns sharing the same resource, such as access to a file.
