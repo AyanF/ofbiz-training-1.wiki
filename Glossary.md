@@ -44,3 +44,6 @@ Line items are anything on an order affecting the order total (e.g. products, ta
 
 #### Mutex
 a program object that is created so that multiple program thread can take turns sharing the same resource, such as access to a file.
+
+#### KPI
+Key performance indicator
