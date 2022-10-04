@@ -50,3 +50,6 @@ Key performance indicator
 
 #### PO
 Purchase Order
+
+#### UAT
+User Acceptance Testing
