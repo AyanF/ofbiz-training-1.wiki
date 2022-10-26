@@ -28,3 +28,6 @@ The service consumer can locate the service metadata in the registry and develop
 6. Discoverability: Services are defined by description documents that constitute supplemental metadata through which they can be effectively discovered. Service discovery provides an effective means for utilizing third-party resources.
 
 7. Composability: Using services as building blocks, sophisticated and complex operations can be implemented. Service orchestration and choreography provide a solid support for composing services and achieving business goals.
+
+#### Bonus
+https://brightsec.com/blog/top-7-soap-api-vulnerabilities/
