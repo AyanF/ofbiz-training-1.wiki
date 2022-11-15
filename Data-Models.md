@@ -54,3 +54,122 @@ PARTY_RELATIONSHIP (PARTY_ID_TO ,PARTY_ID_FROM, ROLE_TYPE_ID_TO, ROLE_TYPE_ID_FR
 'SUPPLIER', 'ORGANIZATION_ROLE', '2022-07-18 18:40:33.615', 'SUPPLIER_REL')
 INSERT INTO
 PARTY_STATUS (STATUS_ID, PARTY_ID, STATUS_DATE) VALUES('PARTY_ENABLED', 'SUP2201', '2021-05-15 17:30:33.715')
+
+### Contact Mech
+
+#### JSON Data
+
+```
+ContactMech for primary address.
+{
+  "ContactMech": {
+    "contactMechId": "SUP_CONT2201",
+    "contactMechTypeId": "POSTAL_ADDRESS"
+  },
+  "PostalAddress": {
+    "contactMechId": "SUP_CONT2201",
+    "address1": "40, Sarafa, Indore",
+    "city": "Indore",
+    "postalCode": "452001",
+    "countryGeoId": "IND",
+    "stateProvinceGeoId": "IN-MP"
+  },
+  "PartyContactMech": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT2201",
+    "fromDate": "2022-07-18 18:40:33.615"
+  },
+  "PartyContactMechPurpose": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT2201",
+    "contactMechPurposeTypeId": "PRIMARY_LOCATION",
+    "fromDate": "2022-07-18 18:40:33.615"
+  }
+}
+
+ContactMech for primary phone.
+{
+  "ContactMech": {
+    "contactMechId": "SUP_CONT1002",
+    "contactMechTypeId": "TELECOM_NUMBER"
+  },
+  "TelecomNumber": {
+    "contactMechId": "SUP_CONT1002",
+    "countryCode": "91",
+    "contactNumber": "09999999999"
+  },
+  "PartyContactMech": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT1002",
+    "fromDate": "2022-07-18 18:40:33.615"
+  },
+  "PartyContactMechPurpose": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT1002",
+    "contactMechPurposeTypeId": "PRIMARY_PHONE",
+    "fromDate": "2022-07-18 18:40:33.615"
+  }
+}
+
+ContactMech for primary email.
+{
+  "ContactMech": {
+    "contactMechId": "SUP_CONT1003",
+    "contactMechTypeId": "EMAIL_ADDRESS",
+    "infoString": "amcomfab@gmail.com"
+  },
+  "PartyContactMech": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT1003",
+    "fromDate": "2022-07-18 18:40:33.615"
+  },
+  "PartyContactMechPurpose": {
+    "partyId": "SUP2201",
+    "contactMechId": "SUP_CONT1003",
+    "contactMechPurposeTypeId": "PRIMARY_EMAIL",
+    "fromDate": "2022-07-18 18:40:33.615"
+  }
+}
+
+```
+
+INSERT queries for contactMech
+ContactMech for primary address.
+INSERT INTO
+CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID) VALUES('SUP_CONT2201', 'POSTAL_ADDRESS')
+ 
+INSERT INTO
+POSTAL_ADDRESS (CONTACT_MECH_ID, ADDRESS1, CITY, POSTAL_CODE, COUNTY_GEO_ID, STATE_PROVINCE_GEO_ID)
+VALUES('SUP_CONT2201', '40, Sarafa, Indore', 'Indore', '452001', 'IND', 'IN-MP')
+ 
+INSERT INTO
+PARTY_CONTACT_MECH (CONTACT_MECH_ID, PARTY_ID, FROM_DATE)
+VALUES('SUP_CONT2201', 'SUP2201', '2022-07-18 18:40:33.615')
+ 
+INSERT INTO
+PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID, CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT2201', 'SUP2201', 'PRIMARY_LOCATION', '2022-07-18 18:40:33.615')
+ContactMech for primary phone.
+ 
+INSERT INTO
+CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID) VALUES('SUP_CONT1002', 'TELECOM_NUMBER')
+ 
+INSERT INTO
+TELECOM_NUMBER (CONTACT_MECH_ID, COUNTRY_CODE, CONTACT_NUMBER) VALUES('SUP_CONT1002', '91', '09999999999')
+ 
+INSERT INTO
+PARTY_CONTACT_MECH (CONTACT_MECH_ID, PARTY_ID, FROM_DATE)
+VALUES('SUP_CONT1002', 'SUP2201', '2022-07-18 18:40:33.615')
+ 
+INSERT INTO
+PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID,CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT1002', 'SUP2201', 'PRIMARY_PHONE', '2022-07-18 18:40:33.615')
+ContactMech for primary email.
+INSERT INTO
+CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID, INFO_STRING) VALUES('SUP_CONT1003', 'EMAIL_ADDRESS', 'amcomfab@gmail.com')
+ 
+INSERT INTO
+PARTY_CONTACT_MECH (CONTACT_MECH_ID, PARTY_ID, FROM_DATE)
+VALUES('SUP_CONT1003', 'SUP2201', '2022-07-18 18:40:33.615'),
+ 
+INSERT INTO
+PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID,CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT1003', 'SUP2201', 'PRIMARY_EMAIL', '2022-07-18 18:40:33.615')
+
