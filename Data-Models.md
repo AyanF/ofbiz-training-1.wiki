@@ -1,4 +1,6 @@
-#### JSON Data for Party Data Model
+### Party Data Model
+
+#### JSON Data 
 
 ```
 {
