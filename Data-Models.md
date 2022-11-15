@@ -2,7 +2,7 @@
 
 ## Party Data Model
 
-### JSON Data 
+### Party Json Data 
 
 ```
 {
@@ -59,11 +59,11 @@ INSERT INTO
 PARTY_STATUS (STATUS_ID, PARTY_ID, STATUS_DATE) VALUES('PARTY_ENABLED', 'SUP2201', '2021-05-15 17:30:33.715')
 ```
 
-### Contact Mech
+## Contact Mech
 
-### JSON Data
+### Contact Json Data
 
-ContactMech for primary address.
+**ContactMech for primary address.**
 
 ```
 
@@ -94,7 +94,9 @@ ContactMech for primary address.
 }
 ```
 
-ContactMech for primary phone.
+**ContactMech for primary phone.**
+
+```
 {
   "ContactMech": {
     "contactMechId": "SUP_CONT1002",
@@ -117,8 +119,11 @@ ContactMech for primary phone.
     "fromDate": "2022-07-18 18:40:33.615"
   }
 }
+```
 
-ContactMech for primary email.
+**ContactMech for primary email.**
+
+```
 {
   "ContactMech": {
     "contactMechId": "SUP_CONT1003",
@@ -140,7 +145,8 @@ ContactMech for primary email.
 
 ```
 
-INSERT queries for contactMech
+### INSERT queries for Contact Mech
+
 **ContactMech for primary address.**
 
 ``` sql
@@ -172,7 +178,11 @@ VALUES('SUP_CONT1002', 'SUP2201', '2022-07-18 18:40:33.615')
  
 INSERT INTO
 PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID,CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT1002', 'SUP2201', 'PRIMARY_PHONE', '2022-07-18 18:40:33.615')
-ContactMech for primary email.
+```
+
+**ContactMech for primary email.**
+
+``` sql
 INSERT INTO
 CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID, INFO_STRING) VALUES('SUP_CONT1003', 'EMAIL_ADDRESS', 'amcomfab@gmail.com')
  
