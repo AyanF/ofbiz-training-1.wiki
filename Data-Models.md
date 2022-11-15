@@ -1,5 +1,3 @@
-# Data Models
-
 ## Party Data Model
 
 ### Party Json Data 
@@ -145,7 +143,7 @@ PARTY_STATUS (STATUS_ID, PARTY_ID, STATUS_DATE) VALUES('PARTY_ENABLED', 'SUP2201
 
 ```
 
-### INSERT queries for Contact Mech
+### Query to insert the data
 
 **ContactMech for primary address.**
 
@@ -164,7 +162,10 @@ VALUES('SUP_CONT2201', 'SUP2201', '2022-07-18 18:40:33.615')
  
 INSERT INTO
 PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID, CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT2201', 'SUP2201', 'PRIMARY_LOCATION', '2022-07-18 18:40:33.615')
-ContactMech for primary phone.
+```
+**ContactMech for primary phone.**
+
+``` sql
  
 INSERT INTO
 CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID) VALUES('SUP_CONT1002', 'TELECOM_NUMBER')
