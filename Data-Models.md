@@ -1,6 +1,8 @@
-### Party Data Model
+# Data Models
 
-#### JSON Data 
+## Party Data Model
+
+### JSON Data 
 
 ```
 {
@@ -33,10 +35,11 @@
 
 ```
 
-#### Query to insert the data
+### Query to insert the data
 
 **Run in exact order to avoid foreing key constraints**
 
+``` sql
 
 INSERT INTO
 PARTY (PARTY_ID, PARTY_TYPE_ID) VALUES( 'SUP2201', 'PARTY_GROUP')
@@ -54,13 +57,16 @@ PARTY_RELATIONSHIP (PARTY_ID_TO ,PARTY_ID_FROM, ROLE_TYPE_ID_TO, ROLE_TYPE_ID_FR
 'SUPPLIER', 'ORGANIZATION_ROLE', '2022-07-18 18:40:33.615', 'SUPPLIER_REL')
 INSERT INTO
 PARTY_STATUS (STATUS_ID, PARTY_ID, STATUS_DATE) VALUES('PARTY_ENABLED', 'SUP2201', '2021-05-15 17:30:33.715')
+```
 
 ### Contact Mech
 
-#### JSON Data
+### JSON Data
+
+ContactMech for primary address.
 
 ```
-ContactMech for primary address.
+
 {
   "ContactMech": {
     "contactMechId": "SUP_CONT2201",
@@ -86,6 +92,7 @@ ContactMech for primary address.
     "fromDate": "2022-07-18 18:40:33.615"
   }
 }
+```
 
 ContactMech for primary phone.
 {
@@ -134,7 +141,10 @@ ContactMech for primary email.
 ```
 
 INSERT queries for contactMech
-ContactMech for primary address.
+**ContactMech for primary address.**
+
+``` sql
+
 INSERT INTO
 CONTACT_MECH (CONTACT_MECH_ID, CONTACT_MECH_TYPE_ID) VALUES('SUP_CONT2201', 'POSTAL_ADDRESS')
  
@@ -172,4 +182,5 @@ VALUES('SUP_CONT1003', 'SUP2201', '2022-07-18 18:40:33.615'),
  
 INSERT INTO
 PARTY_CONTACT_MECH_PURPOSE(CONTACT_MECH_ID, PARTY_ID,CONTACT_MECH_PURPOSE_TYPE_ID, FROM_DATE) VALUES('SUP_CONT1003', 'SUP2201', 'PRIMARY_EMAIL', '2022-07-18 18:40:33.615')
+```
 
