@@ -1,0 +1,3 @@
+### 8th Standard
+#### Pythagoras Theorem
+The Pythagoras theorem states that if a triangle is right-angled (90 degrees), then the square of the hypotenuse is equal to the sum of the squares of the other two sides. Observe the following triangle ABC, in which we have BC2 = AB2 + AC2​​. Here, ​​​​AB is the base, AC is the altitude (height), and BC is the hypotenuse. It is to be noted that the hypotenuse is the longest side of a right-angled triangle
