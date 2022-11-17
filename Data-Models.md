@@ -77,6 +77,232 @@ FROM PARTY_STATUS
 WHERE PARTY_ID = 'SUP2201'
 
 ```
+## Order Data Model
+
+#### Order Json data
+```
+{
+  "OrderHeader": {
+    "orderId": "ORDER_2201",
+    "orderTypeId": "PURCHASE_ORDER",
+    "orderName": "Demo Purchase Order",
+    "orderDate": "2022-6-09 14:37:06.022",
+    "entryDate": "2022-6-09 14:37:06.022",
+    "statusId": "ORDER_CREATED",
+    "createdBy": "admin",
+    "currencyUom": "USD",
+    "remainingSubTotal": "10000.00",
+    "grandTotal": "10000.00"
+  },
+  "OrderItem": {
+    "orderItems": [
+      {
+        "orderId": "ITEM_2201",
+        "orderItemSeqId": "00001",
+        "orderItemTypeId": "PRODUCT_ORDER_ITEM",
+        "productId": "PROD_SHIRT_O4_BLUE_L",
+        "isPromo": "N",
+        "quantity": "10.0000",
+        "statusId": "ITEM_CREATED"
+      }
+    ]
+  },
+  "OrderRole": {
+    "OrderRoles": [
+      {
+        "orderId": "ORDER_2201",
+        "partyId": "Company",
+        "roleTypeId": "BILL_TO_CUSTOMER"
+      },
+      {
+        "orderId": "ORDER_2201",
+        "partyId": "SUP2201",
+        "roleTypeId": "BILL_FROM_VENDOR"
+      },
+      {
+        "orderId": "ORDER_2201",
+        "partyId": "SUP2201",
+        "roleTypeId": "SHIP_FROM_VENDOR"
+      }
+    ]
+  },
+  "OrderContactMech": {
+    "OrderContactMechs": [
+      {
+        "orderId": "ORDER_2201",
+        "contactMechPurposeTypeId": "BILLING_LOCATION",
+        "contactMechId": "9000"
+      },
+      {
+        "orderId": "ORDER_2201",
+        "contactMechPurposeTypeId": "SHIPPING_LOCATION",
+        "contactMechId": "FACILITY_CONT_1009"
+      },
+      {
+        "orderId": "ORDER_2201",
+        "contactMechPurposeTypeId": "PUR_RET_LOCATION",
+        "contactMechId": "SUP_CONT2201"
+      }
+    ]
+  },
+  "OrderItemShipGroup": {
+    "orderId": "ORDER_2201",
+    "shipGroupSeqId": "00001",
+    "carrierPartyId": "_NA_",
+    "carrierRoleTypeId": "CARRIER",
+    "contactMechId": "9200",
+    "maySplit": "N",
+    "isGift": "N"
+  },
+  "OrderItemShipGroupAssoc": {
+    "OrderItemShipGroupAssoc": [
+      {
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00001",
+        "shipGroupSeqId": "00001",
+        "quantity": "10.0"
+      }
+    ]
+  },
+  "OrderStatus": {
+    "OrderStatusList": [
+      {
+        "orderStatusId": "OS_2201",
+        "statusId": "ORDER_CREATED",
+        "orderId": "ORDER_2201",
+        "statusDatetime": "2022-6-09 14:37:06.022",
+        "statusUserLogin": "admin"
+      },
+      {
+        "orderStatusId": "OS_1002",
+        "statusId": "ITEM_CREATED",
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00001",
+        "statusDatetime": "2022-6-09 14:37:06.022",
+        "statusUserLogin": "admin"
+      },
+      {
+        "orderStatusId": "OS_1003",
+        "statusId": "ITEM_CREATED",
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00002",
+        "statusDatetime": "2022-6-09 14:37:06.022",
+        "statusUserLogin": "admin"
+      }
+    ]
+  },
+  "Shipment": {
+    "shipmentId": "SHIP_2201",
+    "shipmentTypeId": "PURCHASE_SHIPMENT",
+    "statusId": "PURCH_SHIP_CREATED",
+    "primaryOrderId": "ORDER_2201",
+    "primaryShipGroupSeqId": "00001",
+    "estimatedShipCost": "500.00",
+    "originContactMechId": "SUP_CONT2201",
+    "destinationFacilityId": "WebStoreWarehouse",
+    "destinationContactMechId": "9200",
+    "destinationTelecomNumberId": "9201",
+    "partyIdTo": "Company",
+    "partyIdFrom": "SUP2201",
+    "createdDate": "2022-6-09 14:37:06.022"
+  },
+  "ShipmentItem": {
+    "ShipmentItem": [
+      {
+        "shipmentId": "SHIP_2201",
+        "shipmentItemSeqId": "00001",
+        "productId": "PROD_SHIRT_O4_BLUE_L",
+        "quantity": "10.00"
+      }
+    ]
+  },
+  "InventoryItem": {
+    "InventoryItems": [
+      {
+        "inventoryItemId": "INV_2201",
+        "inventoryItemTypeId": "NON_SERIAL_INV_ITEM",
+        "productId": "PROD_SHIRT_O4_BLUE_L",
+        "ownerPartyId": "Company",
+        "datetimeReceived": "2022-06-06 13:27:07.024",
+        "facilityId": "WebStoreWarehouse",
+        "quantityOnHandTotal": "10.00",
+        "availableToPromiseTotal": "10.00",
+        "accountingQuantityTotal": "10.00",
+        "currencyUomId": "USD"
+      }
+    ]
+  },
+  "OrderShipment": {
+    "OrderShipments": [
+      {
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00001",
+        "shipmentId": "SHIP_2201",
+        "shipmentItemSeqId": "00001",
+        "quantity": "10.00",
+        "shipGroupSeqId": "00001"
+      }
+    ]
+  },
+  "ShipmentReceipt": {
+    "ShipmentReceipt": [
+      {
+        "receiptId": "RECEIPT_2201",
+        "inventoryItemId": "NV_2201",
+        "productId": "JEANS_04_BLUE_M",
+        "shipmentId": "SHIP_2201",
+        "shipmentItemSeqId": "00001",
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00002",
+        "quantityAccepted": "10.00",
+        "datetimeReceived": "2022-06-06 13:27:07.024"
+      }
+    ]
+  },
+  "Invoice": {
+    "invoiceId": "INV_2201",
+    "invoiceTypeId": "PURCHASE_INVOICE",
+    "partyIdFrom": "",
+    "partyId": "Company",
+    "statusId": "INVOICE_PAID",
+    "invoiceDate": "2022-06-06 13:27:07.024",
+    "paidDate": "2022-06-07 13:27:07.024",
+    "currencyUomId": "USD"
+  },
+  "InvoiceItem": {
+    "InvoiceItems": [
+      {
+        "invoiceId": "INV_2201",
+        "invoiceItemSeqId": "00001",
+        "invoiceItemTypeId": "INV_FPROD_ITEM",
+        "overrideGlAccountId": "224153",
+        "productId": "PROD_SHIRT_O4_BLUE_L",
+        "parentInvoiceId": "INV_2201",
+        "parentInvoiceItemSeqId": "00001",
+        "quantity": "10.00",
+        "amount": "7500.00"
+      }
+    ]
+  },
+  "OrderItemBilling": {
+    "OrderItemBillings": [
+      {
+        "orderId": "ORDER_2201",
+        "orderItemSeqId": "00001",
+        "invoiceId": "INV_2201",
+        "invoiceItemSeqId": "00001",
+        "itemIssuanceId": "",
+        "shipmentReceiptId": "RECEIPT_2201",
+        "quantity": "10.00",
+        "amount": "7500.00"
+      }
+    ]
+  }
+}
+
+
+```
+
 
 ## Contact Mech
 
