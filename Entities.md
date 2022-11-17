@@ -1,4 +1,4 @@
-#### Attribute Entities
+### Attribute Entities
 
 PartyAttribute
 
@@ -56,7 +56,7 @@ FixedAssetAttribute
 
 AcctgTransTypeAttr
 
-#### Attribute type entities 
+### Attribute type entities 
 
 PartyTyoeAttr
 
